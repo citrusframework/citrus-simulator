@@ -14,7 +14,7 @@
   <inceptionYear>2017</inceptionYear>
 
   <properties>
-    <java.version>17</java.version>
+    <java.version>25</java.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
@@ -25,22 +25,22 @@
     <maven.gpg.plugin.version>3.2.8</maven.gpg.plugin.version>
     <maven.sonatype.central.plugin.version>0.11.0</maven.sonatype.central.plugin.version>
 
-    <lombok.version>1.18.46</lombok.version>
-    <citrus.version>5.0.2</citrus.version>
+    <lombok.version>1.18.48</lombok.version>
+    <citrus.version>5.2.1</citrus.version>
 
-    <spring-boot.version>4.1.1</spring-boot.version>
+    <spring-boot.version>4.2.0</spring-boot.version>
     <testng.version>7.12.0</testng.version>
     <wsdl4j.version>1.6.3</wsdl4j.version>
     <xerces.version>2.12.2</xerces.version>
     <xstream.version>1.4.21</xstream.version>
 
-    <!-- see https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-log4j2/4.1.0/dependencies -->
-    <log4j2.version>2.25.5</log4j2.version>
-    <!-- see https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-logging/4.1.0/dependencies -->
-    <logback.classic.version>1.5.34</logback.classic.version>
+    <!-- see https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-log4j2/4.2.0/dependencies -->
+    <log4j2.version>2.26.1</log4j2.version>
+    <!-- see https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-logging/4.2.0/dependencies -->
+    <logback.classic.version>1.6.6</logback.classic.version>
 
-    <node.version>v24.18.0</node.version>
-    <npm.version>11.16.0</npm.version>
+    <node.version>v26.15.0</node.version>
+    <npm.version>11.31.3</npm.version>
 
     <skip.gpg>false</skip.gpg>
     <reuseForks>true</reuseForks>

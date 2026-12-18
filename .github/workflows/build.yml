@@ -44,7 +44,7 @@ jobs:
       - name: Set up JDK 17
         uses: AdoptOpenJDK/install-jdk@v1
         with:
-          version: "17"
+          version: "25"
       - name: Checkout code
         uses: actions/checkout@v7
       - name: Cache Maven packages

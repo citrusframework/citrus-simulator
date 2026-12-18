@@ -190,7 +190,7 @@ describe('Scenario Management Component', () => {
 
         // @ts-expect-error: Access private member for testing
         expect(component.filterFormValueChanges).not.toBeNull();
-        // eslint-disable-next-line @typescript-eslint/no-deprecated
+
         expect(filterFormValueChangesSubject.subscribe).toHaveBeenCalled();
 
         expect(component.filterForm.getRawValue()).toEqual({ nameContains: null });

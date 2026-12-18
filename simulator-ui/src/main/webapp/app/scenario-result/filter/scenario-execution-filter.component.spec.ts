@@ -126,7 +126,7 @@ describe('ScenarioExecution Filter Component', () => {
         expect(component.valueChanged).toBeFalsy();
         // @ts-expect-error: Access private property for testing
         expect(component.filterFormValueChanges).not.toBeNull();
-        // eslint-disable-next-line @typescript-eslint/no-deprecated
+
         expect(filterFormValueChangesSubject.subscribe).toHaveBeenCalled();
 
         expect(component.filterForm.getRawValue()).toEqual({
