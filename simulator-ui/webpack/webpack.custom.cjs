@@ -129,6 +129,25 @@ module.exports = async (config, options, targetOptions) => {
     }),
   );
 
+  // Bootstrap, bootswatch and MDB still rely on Sass features deprecated in Dart Sass 3, which we cannot fix ourselves.
+  const silenceSassDeprecations = rules => {
+    for (const rule of rules ?? []) {
+      for (const use of [].concat(rule.use ?? [], rule.rules ?? [], rule.oneOf ?? [])) {
+        if (use && typeof use === 'object') {
+          if (typeof use.loader === 'string' && use.loader.includes('sass-loader')) {
+            const sassOptions = use.options.sassOptions;
+            use.options.sassOptions = loaderContext => ({
+              ...(typeof sassOptions === 'function' ? sassOptions(loaderContext) : sassOptions),
+              silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'if-function'],
+            });
+          }
+          silenceSassDeprecations([use]);
+        }
+      }
+    }
+  };
+  silenceSassDeprecations(config.module?.rules);
+
   config = merge(
     config,
     // jhipster-needle-add-webpack-config - JHipster will add custom config
