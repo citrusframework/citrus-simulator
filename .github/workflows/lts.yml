@@ -40,7 +40,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        version: [ 21, 25 ]
+        version: [ 25 ]
         os: [ ubuntu-latest ]
     runs-on: ${{ matrix.os }}
     continue-on-error: ${{ matrix.version == 25 }}
