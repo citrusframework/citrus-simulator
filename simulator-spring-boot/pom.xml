@@ -17,7 +17,7 @@
   <properties>
     <!-- Plugin Management -->
     <hibernate.version>7.4.14.Final</hibernate.version>
-    <org.mapstruct.version>1.6.3</org.mapstruct.version>
+    <org.mapstruct.version>1.7.0</org.mapstruct.version>
   </properties>
 
   <dependencies>
